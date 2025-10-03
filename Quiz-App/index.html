@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TypeScript Oefenquiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-container">
+
+    
+    <div id="start-screen" class="start-screen">
+      <h1>Daygham's TypeScript Oefenquiz</h1>
+      <p>Klaar om te oefenen met algoritmes, variabelen, conditionals, loops en arrays?</p>
+      <button id="start-btn" class="big-btn">Start quiz</button>
+    </div>
+
+    
+    <div id="quiz" class="hidden">
+      <div id="progress">Vraag 1 van 40</div>
+      <p id="question">Vraag komt hier...</p>
+      <div id="options" role="list"></div>
+
+      <div class="controls">
+        <button id="prev-btn" class="control-btn">Vorige</button>
+        <button id="next-btn" class="control-btn">Volgende</button>
+      </div>
+    </div>
+
+    
+    <div id="result" class="hidden">
+      <h2>Quiz afgelopen!</h2>
+      <p id="score"></p>
+      <div class="result-controls">
+        <button id="restart-btn" class="control-btn">Opnieuw spelen</button>
+        <button id="back-to-start-btn" class="control-btn">Terug naar start</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
